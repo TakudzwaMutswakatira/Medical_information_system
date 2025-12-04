@@ -23,6 +23,7 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         MANUAL_FINALIZATION
         ${PROJECT_SOURCES}
         person.h person.cpp
+        patient.h patient.cpp
     )
 # Define target properties for Android with Qt 6 as:
 #    set_property(TARGET Medical_information_system APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR
